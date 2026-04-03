@@ -1,5 +1,9 @@
 # LLM Performance Evaluation: Cloud vs Open-Source Models
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Gemini](https://img.shields.io/badge/LLM-Google_Gemini_2.5_Flash-green)
+![Groq](https://img.shields.io/badge/LLM-Groq-orange)
+
 ## Objective
 โปรเจกต์นี้จัดทำขึ้นเพื่อทดลองและประเมินผลประสิทธิภาพของ AI Models ระหว่าง **Gemini 2.5 Flash** และ **Llama-3.1 8B** เพื่อหาความเหมาะสมในการนำไปใช้งานจริง โดยวัดผลในด้านความถูกต้องของภาษาไทย และความเร็วในการประมวลผล (Latency)
 
