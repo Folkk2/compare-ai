@@ -17,10 +17,13 @@
 
 ## Results & Visualizations
 ### เปรียบเทียบคำตอบ และ Latency
-<img width="818" height="230" alt="image" src="https://github.com/user-attachments/assets/e94e69b4-9c3b-471a-9767-2aedd8beadd4" />
+<img width="611" height="581" alt="image" src="https://github.com/user-attachments/assets/03500b28-2ea6-4cd1-a5e3-26902d24f479" />
+
+
 
 ### เปรียบเทียบ Latency
-<img width="397" height="258" alt="image" src="https://github.com/user-attachments/assets/6d431691-1346-453b-9e7f-e6fd4a8d2000" />
+<img width="527" height="362" alt="image" src="https://github.com/user-attachments/assets/8c9d7aae-6417-48d1-a5a4-7e0d63bbfd4b" />
+
 
 ## Business Recommendation
 จากการทดสอบเบื้องต้น พบว่า:
